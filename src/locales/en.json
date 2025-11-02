@@ -278,5 +278,9 @@
     "terms": "Terms of Use",
     "social": "Follow Us",
     "rights": "All rights reserved"
+  },
+  "theme": {
+    "dark": "Dark Mode",
+    "light": "Light Mode"
   }
 }
